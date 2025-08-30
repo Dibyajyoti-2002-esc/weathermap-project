@@ -1,0 +1,63 @@
+/* Additional App-specific styles */
+.weather-app {
+  position: relative;
+}
+
+.weather-header {
+  position: relative;
+  z-index: 10;
+}
+
+.weather-content {
+  position: relative;
+  z-index: 5;
+}
+
+/* Animation for weather info panel */
+.weather-info {
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Loading animation */
+.loading {
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .weather-header h1 {
+    font-size: 2rem;
+  }
+  
+  .weather-header p {
+    font-size: 1rem;
+  }
+  
+  .weather-content {
+    padding: 0.5rem;
+  }
+  
+  .search-section {
+    padding: 1rem;
+  }
+}
